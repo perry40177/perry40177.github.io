@@ -13,6 +13,11 @@ body > div {
   top: 350px;
 }
 
+#button-box2 {
+  position: relative;
+  top: 355px;
+}
+
 button {
   width: 120px;
   padding: 5px;
@@ -23,6 +28,14 @@ button {
   background: green;
 }
 
+#reddify {
+  background: red
+}
+
+#decBlue {
+  background: blue
+}
+
 #reset {
-  background: red;
+  background: rgb(161, 7, 7);
 }
